@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>CS Student · Systems Builder · ML Engineer</b><br />
+  <b>Computer Science Graduate · Systems & AI Builder</b><br />
   <sub>From kernel primitives to neural networks — built to understand how the layers actually work.</sub>
 </p>
 
@@ -38,7 +38,7 @@ I build compact, inspectable implementations of the layers developers usually co
 <tr>
 <td width="50%" valign="top">
 <h3>03 · <a href="https://github.com/Lei-TzuY/userspace-tcpip-stack">Userspace TCP/IP Stack</a></h3>
-<p><code>C99</code> <code>Networking</code> <code>PCAP</code></p>
+<p><code>Rust</code> <code>Networking</code> <code>PCAP</code></p>
 <p>Packet parsing, PCAP/PCAPNG, reassembly, TCP state and stream analysis, protocol decoders, and recursive tunnels.</p>
 <p><b>Inspect:</b> <a href="https://github.com/Lei-TzuY/userspace-tcpip-stack/tree/main/tests">fixtures + tests</a> · <a href="https://github.com/Lei-TzuY/userspace-tcpip-stack/actions/workflows/ci.yml">sanitizer/fuzz CI</a> · <a href="https://github.com/Lei-TzuY/userspace-tcpip-stack/tree/main/fuzz">fuzz corpus</a></p>
 </td>
@@ -88,8 +88,6 @@ specify invariant → build complete path → test failure modes → measure →
 **[Intelligent Software Quality Assurance](https://github.com/Lei-TzuY/Quality_Assurance)** — executable research prototype connecting machine-readable quality rules, runtime observations, traceability, and quantitative NFR scoring.
 
 **[Candy Defect Detection](https://github.com/Lei-TzuY/candy_detect)** — multi-camera computer-vision workflow for capture, inference, recording, annotation, and reporting. Reproducible evaluation remains the next milestone.
-
-**[Picture Magician](https://github.com/Lei-TzuY/change-clothes)** — Flask + ComfyUI virtual try-on and image-workflow prototype.
 
 ---
 
