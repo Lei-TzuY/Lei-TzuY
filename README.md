@@ -85,7 +85,7 @@ specify invariant → build complete path → test failure modes → measure →
 
 **[TinyDB](https://github.com/Lei-TzuY/tinydb-c)** — compact SQL database in C with B+ tree storage, WAL recovery, transactions, secondary indexes, query execution, and cross-platform CI.
 
-**[Intelligent Software Quality Assurance](https://github.com/Lei-TzuY/Quality_Assurance)** — executable research prototype connecting machine-readable quality rules, runtime observations, traceability, and quantitative NFR scoring.
+**[Vertical Traditional Chinese OCR + Translation](https://github.com/Lei-TzuY/vertical-zh-ocr-translation-poc)** — local PaddleOCR / Surya / Qwen-VL comparison for vertical Traditional Chinese pages, producing English drafts for human review rather than publication-ready automatic translation.
 
 **[Candy Defect Detection](https://github.com/Lei-TzuY/candy_detect)** — multi-camera computer-vision workflow for capture, inference, recording, annotation, and reporting. Reproducible evaluation remains the next milestone.
 
