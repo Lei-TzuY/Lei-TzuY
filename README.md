@@ -89,8 +89,6 @@ specify invariant → build complete path → test failure modes → measure →
 
 **[Candy Defect Detection](https://github.com/Lei-TzuY/candy_detect)** — multi-camera computer-vision workflow for capture, inference, recording, annotation, and reporting. Reproducible evaluation remains the next milestone.
 
-
-
 ---
 
 ## `04 / current direction`
